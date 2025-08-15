@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Me livrando da maldição</title>
+</head>
+
+<body>
+    <h1>
+        <?php 
+        print "Olá Mundo! \u{1F30E}";
+        ?>
+    </h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi nesciunt omnis voluptatum nemo id? Eum numquam,
+        distinctio maxime dolorem itaque iure in nostrum dolorum ea tempora soluta eius quidem? Iusto.</p>
+</body>
+
+</html>

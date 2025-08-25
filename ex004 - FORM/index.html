@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulário de Apresentação</title>
+    <link rel="stylesheet" href="styles/style.css" />
+  </head>
+  <body>
+    <div class="login-container">
+      <h2>Apresente-se para nós</h2>
+      <form action="php/cadastro.php" method="get" autocomplete="on">
+        <div class="input-group">
+          <label for="firstName">Nome</label>
+          <input
+            type="text"
+            id="firstName"
+            name="primeironome"
+            placeholder="Seu primeiro nome"
+            required
+          />
+        </div>
+        <div class="input-group">
+          <label for="lastName">Sobrenome</label>
+          <input
+            type="text"
+            id="lastName"
+            name="segundonome"
+            placeholder="Seu sobrenome"
+            required
+          />
+        </div>
+        <button type="submit">Enviar</button>
+      </form>
+      <a href="pages/page.html" target="_self" rel="next" class="signup-link">
+        <p class="signup-link">Preencha com seus dados.</p>
+      </a>
+    </div>
+  </body>
+</html>

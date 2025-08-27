@@ -1,0 +1,104 @@
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background-image: linear-gradient(to right, blue, black);
+        }
+        main { /*ESSE É O MAIN O CONTEUDO (container) TODO TODO TOODO*/ 
+            display: flex;
+            flex-direction: row;
+            position: absolute;
+            align-items: center; /*Centralizei na vertical*/
+            background-color: rgb(0, 255, 85);
+            top: 50%;
+            left: 50%;
+            padding: 10px;
+            transform: translate(-50%,-50%);
+            border-radius: 5px 10px;
+            box-shadow: 2px 2px 2px black;
+            padding-right: 30px;
+            border-radius: 30px 0px;
+
+            max-width: 50vw; /*Aqui eu ajustei o tamanho do login como todo*/
+           
+        }
+
+        /*
+        main - conteudo como todo
+        colocar dentro das divs com relative
+        
+        */
+         main > #imagem{ /*Aqui eu to ajustando a imagem dentro da div, pq ele n ta encaixando fora da foto (container)*/
+           margin: -14px -10px;
+           padding-right: 50px ;
+        }
+        img { /* Deixando a imagem com 100% dentro do Main */
+            width: 100%;
+            height: 100%;
+        }
+        h1 { /*H1 TAMANHO E CENTRALIZADO*/  
+            position: relative;
+            text-align: center;
+            background-color: rgb(238, 255, 0);
+        }
+        form { 
+            width: 100%;
+            background-color: rgba(0, 47, 255, 0.37);
+            padding: 20px;
+        }
+        form #numbers-containers { /*Da parte de fora do Number (container)*/ 
+            display: flex;
+            justify-content: start;
+            width: 100%;
+            flex-flow: column nowrap;
+            margin-bottom: 10px;
+            background-color: red;
+        }
+        form input#number { /*Da parte de dentro do Number*/ 
+            position: relative;
+            padding: 12px;
+            border: none;
+            border-radius: 4px;
+            box-shadow: 2px 2px 7px 0 rgb(0, 0, 0, 0.2);
+            outline: none;
+            color: dimgray;        
+            background-color: rgb(0, 247, 255);
+        }
+        form #container-buttons{ /*Da parte de fora do botão (container)*/ 
+            position: relative;
+            display: flex;
+            justify-content: center;
+            background-color: brown;
+        }
+        form button#button { /*Da parte de dentro do botão*/ 
+            padding: 12.5px 30px;
+            border: 0;
+            border-radius: 100px;
+            background-color: #00ff0d;
+            color: #ffffff;
+            font-weight: Bold;
+            transition: all 0.5s;
+            -webkit-transition: all 0.5s;
+            }
+            button:hover {
+            background-color: #6fc5ff;
+            box-shadow: 0 0 20px #6fc5ff50;
+            transform: scale(1.1);
+            cursor: pointer;
+            }
+
+            button:active {
+            background-color: #3d94cf;
+            transition: all 0.25s;
+            -webkit-transition: all 0.25s;
+            box-shadow: none;
+            transform: scale(0.98);
+            }
+@media screen and (max-width: 929px){
+    img {
+        display: none;
+    }
+    main > #imagem{ /*Aqui eu to ajustando a imagem dentro da div, pq ele n ta encaixando fora da foto (container)*/
+           margin: 0px;
+           padding-right: 15px;
+        }
+    
+}

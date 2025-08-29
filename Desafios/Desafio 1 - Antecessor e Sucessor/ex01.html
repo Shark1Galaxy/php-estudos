@@ -9,15 +9,11 @@
 
 <body>
     <main>
-    <div id="imagem">
-        <!-- imagem -->
-            <img src="background/870482c8a6c7caf9e0bc895346cc8bee.jpg" alt="neymar">
-    </div>
-        <form action="resultado.php">
+        <form action="php/result.php" method="get" autocomplete="on">
             <h1>Contador</h1>
             <div id="numbers-containers">
                 <label for="number">Número: </label>
-                <input type="bytesDate" name="numberos" id="number" required placeholder="Digite um número">
+                <input type="number" name="numberos" id="number" required placeholder="Digite um número">
             </div>
             <div id="container-buttons">
                 <button type="submit" value="Calcular" id="button">
